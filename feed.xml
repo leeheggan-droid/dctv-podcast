@@ -5,7 +5,7 @@
     <link>https://tv.leeheggan.tech</link>
     <description>Hosted by Lee Heggan. The weekly AI-anchored wrap of Asia-Pacific data-centre news. Claire and Wenjia walk the biggest leases, builds, loans and market moves across APAC every week — every claim sourced and reviewed before air. Watch the show at tv.leeheggan.tech.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 08 Nov 2026 23:04:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 04:46:49 +0000</lastBuildDate>
     <generator>dc-tv pipeline/podcast.py</generator>
     <atom:link href="https://leeheggan-droid.github.io/dctv-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Lee Heggan</itunes:author>
@@ -24,6 +24,98 @@
       <itunes:name>Lee Heggan</itunes:name>
       <itunes:email>tv@leeheggan.tech</itunes:email>
     </itunes:owner>
+    <item>
+      <title>NEXTDC Raises Guidance. M3 Still Needs Power. | DC TV</title>
+      <link>https://www.youtube.com/watch?v=h6zh9jdnxlk</link>
+      <description>NEXTDC raised its FY27 guidance while additional Melbourne capacity still waits for power. This edition of DC TV also covers AirTrunk's Andhra Pradesh proposal, ByteDance's financing delays in Malaysia, new US chip licensing rules, APAC markets, and what Spot and Atlas show about robotics in fabs.
+
+Weekly APAC data centre news · 22 November 2026 · AI-presented by DC TV
+
+0:00 Lee's opener
+0:17 This week
+0:57 NEXTDC and Melbourne power
+2:46 AirTrunk in India
+3:43 ByteDance in Malaysia
+4:35 US chip licensing
+5:51 Around the world
+7:28 Markets
+9:08 Brain
+10:28 Body
+11:24 Close
+
+Story sources
+NEXTDC FY27 guidance — https://announcements.asx.com.au/asxpdf/20261120/pdf/076txlk56xf2vm.pdf
+AirTrunk Andhra Pradesh MoU — https://airtrunk.com/airtrunk-signs-mou-for-proposed-data-centre-campuses-in-andhra-pradesh/
+ByteDance Malaysia reporting — https://w.media/bytedances-malaysian-data-center-plans-stall-on-two-fronts/
+US BIS interim final rule — https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+PDG TY1 financing — https://princetondg.com/press-releases/pdg-increases-financing-for-its-flagship-campus-in-tokyo-to-usd-327-million/
+Eno and the Genesis AI funding announcement — https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html
+Inkling 2 Mini and its developer demonstration — https://huggingface.co/blog/inkling2mini
+Boston Dynamics and GlobalFoundries — https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/
+
+NEXTDC reaffirmed FY27 capex of A$4.5–5.0bn. The figure includes about A$230m of capitalised interest. NEXTDC reported a like-for-like reduction of about A$980m against the August guidance before that interest.
+
+Visual credits
+Google Maps: ©2026 Google. Indonesia map data: TMap Mobility. Brazil map data: INEGI.
+Eno company demonstration: Genesis AI press kit.
+Spot file photo: Saggittarius A, cropped for DC TV, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Spot_in_Milan.jpg
+Atlas file photo: Damian B Oh, cropped for DC TV, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(1).jpg
+Photo licence — https://creativecommons.org/licenses/by-sa/4.0/
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</description>
+      <content:encoded>&lt;p&gt;NEXTDC raised its FY27 guidance while additional Melbourne capacity still waits for power. This edition of DC TV also covers AirTrunk's Andhra Pradesh proposal, ByteDance's financing delays in Malaysia, new US chip licensing rules, APAC markets, and what Spot and Atlas show about robotics in fabs.&lt;/p&gt;
+&lt;p&gt;Weekly APAC data centre news · 22 November 2026 · AI-presented by DC TV&lt;/p&gt;
+&lt;p&gt;0:00 Lee's opener&lt;br/&gt;0:17 This week&lt;br/&gt;0:57 NEXTDC and Melbourne power&lt;br/&gt;2:46 AirTrunk in India&lt;br/&gt;3:43 ByteDance in Malaysia&lt;br/&gt;4:35 US chip licensing&lt;br/&gt;5:51 Around the world&lt;br/&gt;7:28 Markets&lt;br/&gt;9:08 Brain&lt;br/&gt;10:28 Body&lt;br/&gt;11:24 Close&lt;/p&gt;
+&lt;p&gt;Story sources&lt;br/&gt;NEXTDC FY27 guidance — https://announcements.asx.com.au/asxpdf/20261120/pdf/076txlk56xf2vm.pdf&lt;br/&gt;AirTrunk Andhra Pradesh MoU — https://airtrunk.com/airtrunk-signs-mou-for-proposed-data-centre-campuses-in-andhra-pradesh/&lt;br/&gt;ByteDance Malaysia reporting — https://w.media/bytedances-malaysian-data-center-plans-stall-on-two-fronts/&lt;br/&gt;US BIS interim final rule — https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors&lt;br/&gt;PDG TY1 financing — https://princetondg.com/press-releases/pdg-increases-financing-for-its-flagship-campus-in-tokyo-to-usd-327-million/&lt;br/&gt;Eno and the Genesis AI funding announcement — https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html&lt;br/&gt;Inkling 2 Mini and its developer demonstration — https://huggingface.co/blog/inkling2mini&lt;br/&gt;Boston Dynamics and GlobalFoundries — https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/&lt;/p&gt;
+&lt;p&gt;NEXTDC reaffirmed FY27 capex of A$4.5–5.0bn. The figure includes about A$230m of capitalised interest. NEXTDC reported a like-for-like reduction of about A$980m against the August guidance before that interest.&lt;/p&gt;
+&lt;p&gt;Visual credits&lt;br/&gt;Google Maps: ©2026 Google. Indonesia map data: TMap Mobility. Brazil map data: INEGI.&lt;br/&gt;Eno company demonstration: Genesis AI press kit.&lt;br/&gt;Spot file photo: Saggittarius A, cropped for DC TV, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Spot_in_Milan.jpg&lt;br/&gt;Atlas file photo: Damian B Oh, cropped for DC TV, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(1).jpg&lt;br/&gt;Photo licence — https://creativecommons.org/licenses/by-sa/4.0/&lt;/p&gt;
+&lt;p&gt;https://tv.leeheggan.tech&lt;br/&gt;#DataCentres #APAC #AI&lt;/p&gt;</content:encoded>
+      <enclosure url="https://media.leeheggan.tech/dc-tv/assets/podcast/audio/ep19.mp3" length="11277459" type="audio/mpeg" />
+      <guid isPermaLink="false">dctv-episode-19</guid>
+      <pubDate>Tue, 24 Nov 2026 04:46:01 +0000</pubDate>
+      <itunes:duration>11:45</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>NEXTDC raised its FY27 guidance while additional Melbourne capacity still waits for power. This edition of DC TV also covers AirTrunk's Andhra Pradesh proposal, ByteDance's financing delays in Malaysia, new US chip licensing rules, APAC markets, and what Spot and Atlas show about robotics in fabs.
+
+Weekly APAC data centre news · 22 November 2026 · AI-presented by DC TV
+
+0:00 Lee's opener
+0:17 This week
+0:57 NEXTDC and Melbourne power
+2:46 AirTrunk in India
+3:43 ByteDance in Malaysia
+4:35 US chip licensing
+5:51 Around the world
+7:28 Markets
+9:08 Brain
+10:28 Body
+11:24 Close
+
+Story sources
+NEXTDC FY27 guidance — https://announcements.asx.com.au/asxpdf/20261120/pdf/076txlk56xf2vm.pdf
+AirTrunk Andhra Pradesh MoU — https://airtrunk.com/airtrunk-signs-mou-for-proposed-data-centre-campuses-in-andhra-pradesh/
+ByteDance Malaysia reporting — https://w.media/bytedances-malaysian-data-center-plans-stall-on-two-fronts/
+US BIS interim final rule — https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+PDG TY1 financing — https://princetondg.com/press-releases/pdg-increases-financing-for-its-flagship-campus-in-tokyo-to-usd-327-million/
+Eno and the Genesis AI funding announcement — https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html
+Inkling 2 Mini and its developer demonstration — https://huggingface.co/blog/inkling2mini
+Boston Dynamics and GlobalFoundries — https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/
+
+NEXTDC reaffirmed FY27 capex of A$4.5–5.0bn. The figure includes about A$230m of capitalised interest. NEXTDC reported a like-for-like reduction of about A$980m against the August guidance before that interest.
+
+Visual credits
+Google Maps: ©2026 Google. Indonesia map data: TMap Mobility. Brazil map data: INEGI.
+Eno company demonstration: Genesis AI press kit.
+Spot file photo: Saggittarius A, cropped for DC TV, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Spot_in_Milan.jpg
+Atlas file photo: Damian B Oh, cropped for DC TV, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(1).jpg
+Photo licence — https://creativecommons.org/licenses/by-sa/4.0/
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</itunes:summary>
+    </item>
     <item>
       <title>DC TV — Episode 18 · 7 November 2026 | Asia-Pacific Data Centre Wrap</title>
       <link>https://www.youtube.com/watch?v=MwhDaoSj8Es</link>
