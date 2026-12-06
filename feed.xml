@@ -5,7 +5,7 @@
     <link>https://tv.leeheggan.tech</link>
     <description>Hosted by Lee Heggan. The weekly AI-anchored wrap of Asia-Pacific data-centre news. Claire and Wenjia walk the biggest leases, builds, loans and market moves across APAC every week — every claim sourced and reviewed before air. Watch the show at tv.leeheggan.tech.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 04:46:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:11:34 +0000</lastBuildDate>
     <generator>dc-tv pipeline/podcast.py</generator>
     <atom:link href="https://leeheggan-droid.github.io/dctv-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Lee Heggan</itunes:author>
@@ -24,6 +24,90 @@
       <itunes:name>Lee Heggan</itunes:name>
       <itunes:email>tv@leeheggan.tech</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Hunter Horizon Park Requests Up to 450 MW | DC TV</title>
+      <link>https://www.youtube.com/watch?v=Iwyp_4hIlEg</link>
+      <description>Hunter Horizon Park is seeking up to 450 MW of grid import capacity in New South Wales. The proposal still needs network upgrades. We also cover kt cloud’s Ansan lease, construction at GS Group’s Donghae project and what Malaysia’s chip-enforcement request means for financing scrutiny in the region.
+
+Weekly APAC data centre news · 6 December 2026 · AI-presented by DC TV
+
+0:00 This week
+0:13 Three projects, three different delivery statuses
+3:18 Ansan and Donghae: Two Different Milestones
+6:26 Chip controls: enforcement requests and financing scrutiny
+9:21 Regional briefs
+9:51 Who pays for the grid?
+10:22 Two separate deals
+10:53 Dated results
+11:44 Maas funding exposure
+12:08 Reward versus reliability
+12:40 Smaller robot models
+13:12 Watch the next milestone
+
+Story sources
+Hunter Horizon Park and Ausgrid upgrades — https://w.media/ausgrid-identifies-major-network-upgrades-for-proposed-300mw-nsw-data-centre/
+Western Downs planning pause — https://www.afr.com/companies/infrastructure/queensland-orders-pause-on-anthropic-data-centre-decision-20261201-p61inz
+Hazelmere planning decision — https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre/
+kt cloud and Keppel’s Ansan lease — https://w.media/keppel-ltd-secures-kt-cloud-as-a-tenant-for-a-planned-60-mw-south-korea-data-center/
+GS Group starts construction in Donghae — https://w.media/gs-group-begins-construction-of-an-ai-data-center-complex-in-donghae-south-korea/
+Malaysia’s chip-import information request — https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement
+Bank scrutiny of Asian AI data-centre financing — https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing
+Viettel and Singtel’s VTS cable — https://www.datacenterdynamics.com/en/news/viettel-singtel-begin-construction-of-2500km-vts-subsea-cable/
+U.S. data-centre rate proposal — https://www.datacenterdynamics.com/en/news/us-representatives-introduce-bill-to-give-federal-regulators-data-center-rate-class-authority/
+Maas Group and Firmus funding exposure — https://www.afr.com/technology/maas-future-hinges-on-firmus-securing-funding-warn-analysts-20261201-p61inx
+Qwen4 evaluation results — https://huggingface.co/blog/qwen4
+How OpenAI measures alignment — https://openai.com/index/how-we-measure-alignment
+Ash-Droid robot model evaluation — https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</description>
+      <content:encoded>&lt;p&gt;Hunter Horizon Park is seeking up to 450 MW of grid import capacity in New South Wales. The proposal still needs network upgrades. We also cover kt cloud’s Ansan lease, construction at GS Group’s Donghae project and what Malaysia’s chip-enforcement request means for financing scrutiny in the region.&lt;/p&gt;
+&lt;p&gt;Weekly APAC data centre news · 6 December 2026 · AI-presented by DC TV&lt;/p&gt;
+&lt;p&gt;0:00 This week&lt;br/&gt;0:13 Three projects, three different delivery statuses&lt;br/&gt;3:18 Ansan and Donghae: Two Different Milestones&lt;br/&gt;6:26 Chip controls: enforcement requests and financing scrutiny&lt;br/&gt;9:21 Regional briefs&lt;br/&gt;9:51 Who pays for the grid?&lt;br/&gt;10:22 Two separate deals&lt;br/&gt;10:53 Dated results&lt;br/&gt;11:44 Maas funding exposure&lt;br/&gt;12:08 Reward versus reliability&lt;br/&gt;12:40 Smaller robot models&lt;br/&gt;13:12 Watch the next milestone&lt;/p&gt;
+&lt;p&gt;Story sources&lt;br/&gt;Hunter Horizon Park and Ausgrid upgrades — https://w.media/ausgrid-identifies-major-network-upgrades-for-proposed-300mw-nsw-data-centre/&lt;br/&gt;Western Downs planning pause — https://www.afr.com/companies/infrastructure/queensland-orders-pause-on-anthropic-data-centre-decision-20261201-p61inz&lt;br/&gt;Hazelmere planning decision — https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre/&lt;br/&gt;kt cloud and Keppel’s Ansan lease — https://w.media/keppel-ltd-secures-kt-cloud-as-a-tenant-for-a-planned-60-mw-south-korea-data-center/&lt;br/&gt;GS Group starts construction in Donghae — https://w.media/gs-group-begins-construction-of-an-ai-data-center-complex-in-donghae-south-korea/&lt;br/&gt;Malaysia’s chip-import information request — https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement&lt;br/&gt;Bank scrutiny of Asian AI data-centre financing — https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing&lt;br/&gt;Viettel and Singtel’s VTS cable — https://www.datacenterdynamics.com/en/news/viettel-singtel-begin-construction-of-2500km-vts-subsea-cable/&lt;br/&gt;U.S. data-centre rate proposal — https://www.datacenterdynamics.com/en/news/us-representatives-introduce-bill-to-give-federal-regulators-data-center-rate-class-authority/&lt;br/&gt;Maas Group and Firmus funding exposure — https://www.afr.com/technology/maas-future-hinges-on-firmus-securing-funding-warn-analysts-20261201-p61inx&lt;br/&gt;Qwen4 evaluation results — https://huggingface.co/blog/qwen4&lt;br/&gt;How OpenAI measures alignment — https://openai.com/index/how-we-measure-alignment&lt;br/&gt;Ash-Droid robot model evaluation — https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model&lt;/p&gt;
+&lt;p&gt;https://tv.leeheggan.tech&lt;br/&gt;#DataCentres #APAC #AI&lt;/p&gt;</content:encoded>
+      <enclosure url="https://media.leeheggan.tech/dc-tv/assets/podcast/audio/ep20.mp3" length="12973587" type="audio/mpeg" />
+      <guid isPermaLink="false">dctv-episode-20</guid>
+      <pubDate>Sun, 06 Dec 2026 05:11:13 +0000</pubDate>
+      <itunes:duration>13:31</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Hunter Horizon Park is seeking up to 450 MW of grid import capacity in New South Wales. The proposal still needs network upgrades. We also cover kt cloud’s Ansan lease, construction at GS Group’s Donghae project and what Malaysia’s chip-enforcement request means for financing scrutiny in the region.
+
+Weekly APAC data centre news · 6 December 2026 · AI-presented by DC TV
+
+0:00 This week
+0:13 Three projects, three different delivery statuses
+3:18 Ansan and Donghae: Two Different Milestones
+6:26 Chip controls: enforcement requests and financing scrutiny
+9:21 Regional briefs
+9:51 Who pays for the grid?
+10:22 Two separate deals
+10:53 Dated results
+11:44 Maas funding exposure
+12:08 Reward versus reliability
+12:40 Smaller robot models
+13:12 Watch the next milestone
+
+Story sources
+Hunter Horizon Park and Ausgrid upgrades — https://w.media/ausgrid-identifies-major-network-upgrades-for-proposed-300mw-nsw-data-centre/
+Western Downs planning pause — https://www.afr.com/companies/infrastructure/queensland-orders-pause-on-anthropic-data-centre-decision-20261201-p61inz
+Hazelmere planning decision — https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre/
+kt cloud and Keppel’s Ansan lease — https://w.media/keppel-ltd-secures-kt-cloud-as-a-tenant-for-a-planned-60-mw-south-korea-data-center/
+GS Group starts construction in Donghae — https://w.media/gs-group-begins-construction-of-an-ai-data-center-complex-in-donghae-south-korea/
+Malaysia’s chip-import information request — https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement
+Bank scrutiny of Asian AI data-centre financing — https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing
+Viettel and Singtel’s VTS cable — https://www.datacenterdynamics.com/en/news/viettel-singtel-begin-construction-of-2500km-vts-subsea-cable/
+U.S. data-centre rate proposal — https://www.datacenterdynamics.com/en/news/us-representatives-introduce-bill-to-give-federal-regulators-data-center-rate-class-authority/
+Maas Group and Firmus funding exposure — https://www.afr.com/technology/maas-future-hinges-on-firmus-securing-funding-warn-analysts-20261201-p61inx
+Qwen4 evaluation results — https://huggingface.co/blog/qwen4
+How OpenAI measures alignment — https://openai.com/index/how-we-measure-alignment
+Ash-Droid robot model evaluation — https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</itunes:summary>
+    </item>
     <item>
       <title>NEXTDC Raises Guidance. M3 Still Needs Power. | DC TV</title>
       <link>https://www.youtube.com/watch?v=h6zh9jdnxlk</link>
