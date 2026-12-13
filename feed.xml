@@ -5,7 +5,7 @@
     <link>https://tv.leeheggan.tech</link>
     <description>Hosted by Lee Heggan. The weekly AI-anchored wrap of Asia-Pacific data-centre news. Claire and Wenjia walk the biggest leases, builds, loans and market moves across APAC every week — every claim sourced and reviewed before air. Watch the show at tv.leeheggan.tech.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:11:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:31:37 +0000</lastBuildDate>
     <generator>dc-tv pipeline/podcast.py</generator>
     <atom:link href="https://leeheggan-droid.github.io/dctv-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Lee Heggan</itunes:author>
@@ -24,6 +24,100 @@
       <itunes:name>Lee Heggan</itunes:name>
       <itunes:email>tv@leeheggan.tech</itunes:email>
     </itunes:owner>
+    <item>
+      <title>APAC commitments: plans, grid agreements and power contracts | DC TV</title>
+      <link>https://www.youtube.com/watch?v=PQW157VjrWI</link>
+      <description>W.Media reports that Sea plans to invest S$1.2 billion over ten years in a 40 MW AI data centre within Singapore's Jurong Island Data Center Park.
+
+Weekly APAC data centre news · 2026-12-13 · AI-presented by DC TV
+
+0:00 This Week on DC TV
+0:15 APAC commitments: plans, grid agreements and power contracts
+2:39 Two separate tracks for data-centre power requirements
+4:52 Malaysia: Water Conditions and Project Approvals
+7:07 Reported Southeast Asian project pauses and Nvidia’s response
+9:20 Osaka and Vietnam
+9:52 Nvidia’s Diversion Response
+10:10 Three Different Deal Stages
+11:07 Markets
+11:37 ResetData’s Contract Milestone
+12:10 Olmo’s TPU Training Run
+12:46 Moving Data, Checking Results
+13:15 What We Need Next
+
+Story sources
+This Week on DC TV (sea) — https://w.media/sea-ltd-to-develop-a-40-mw-ai-data-center-in-singapore/
+This Week on DC TV (nsw) — https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/
+This Week on DC TV (water) — https://w.media/malaysia-to-reject-new-data-center-applications-if-water-supply-is-insufficient/
+This Week on DC TV (datagrid) — https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection/
+APAC commitments: plans, grid agreements and power contracts (amazon_ppa) — https://w.media/amazon-secures-114-mw-renewable-energy-supply-for-malaysian-data-centers/
+Two separate tracks for data-centre power requirements (aemc) — https://w.media/aemc-consults-on-mandatory-firming-obligation-for-australias-data-centres/
+Malaysia: Water Conditions and Project Approvals (malaysia_pipeline) — https://www.edgeprop.my/content/1918685/forty-three-60-approved-data-centre-projects-peninsular-malaysia-still-planning
+Reported Southeast Asian project pauses and Nvidia’s response (chip_halts) — https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources
+Reported Southeast Asian project pauses and Nvidia’s response (nvidia) — https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership
+Osaka and Vietnam (osaka) — https://w.media/capitaland-investment-commences-development-of-data-center-in-osaka/
+Osaka and Vietnam (viettel) — https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/
+Three Different Deal Stages (reech) — https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam/
+Three Different Deal Stages (stack) — https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers
+Three Different Deal Stages (nextdc) — https://w.media/nextdc-pushes-back-against-goodman-and-digital-realty-as-stake-reaches-19-9/
+ResetData’s Contract Milestone (resetdata) — https://w.media/centuria-commits-further-au80m-to-resetdata-after-au200m-contract/
+Olmo’s TPU Training Run (olmo) — https://huggingface.co/blog/allenai/google-cloud-neurips
+Moving Data, Checking Results (storage) — https://huggingface.co/blog/hf-s3ream
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</description>
+      <content:encoded>&lt;p&gt;W.Media reports that Sea plans to invest S$1.2 billion over ten years in a 40 MW AI data centre within Singapore's Jurong Island Data Center Park.&lt;/p&gt;
+&lt;p&gt;Weekly APAC data centre news · 2026-12-13 · AI-presented by DC TV&lt;/p&gt;
+&lt;p&gt;0:00 This Week on DC TV&lt;br/&gt;0:15 APAC commitments: plans, grid agreements and power contracts&lt;br/&gt;2:39 Two separate tracks for data-centre power requirements&lt;br/&gt;4:52 Malaysia: Water Conditions and Project Approvals&lt;br/&gt;7:07 Reported Southeast Asian project pauses and Nvidia’s response&lt;br/&gt;9:20 Osaka and Vietnam&lt;br/&gt;9:52 Nvidia’s Diversion Response&lt;br/&gt;10:10 Three Different Deal Stages&lt;br/&gt;11:07 Markets&lt;br/&gt;11:37 ResetData’s Contract Milestone&lt;br/&gt;12:10 Olmo’s TPU Training Run&lt;br/&gt;12:46 Moving Data, Checking Results&lt;br/&gt;13:15 What We Need Next&lt;/p&gt;
+&lt;p&gt;Story sources&lt;br/&gt;This Week on DC TV (sea) — https://w.media/sea-ltd-to-develop-a-40-mw-ai-data-center-in-singapore/&lt;br/&gt;This Week on DC TV (nsw) — https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/&lt;br/&gt;This Week on DC TV (water) — https://w.media/malaysia-to-reject-new-data-center-applications-if-water-supply-is-insufficient/&lt;br/&gt;This Week on DC TV (datagrid) — https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection/&lt;br/&gt;APAC commitments: plans, grid agreements and power contracts (amazon_ppa) — https://w.media/amazon-secures-114-mw-renewable-energy-supply-for-malaysian-data-centers/&lt;br/&gt;Two separate tracks for data-centre power requirements (aemc) — https://w.media/aemc-consults-on-mandatory-firming-obligation-for-australias-data-centres/&lt;br/&gt;Malaysia: Water Conditions and Project Approvals (malaysia_pipeline) — https://www.edgeprop.my/content/1918685/forty-three-60-approved-data-centre-projects-peninsular-malaysia-still-planning&lt;br/&gt;Reported Southeast Asian project pauses and Nvidia’s response (chip_halts) — https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources&lt;br/&gt;Reported Southeast Asian project pauses and Nvidia’s response (nvidia) — https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership&lt;br/&gt;Osaka and Vietnam (osaka) — https://w.media/capitaland-investment-commences-development-of-data-center-in-osaka/&lt;br/&gt;Osaka and Vietnam (viettel) — https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/&lt;br/&gt;Three Different Deal Stages (reech) — https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam/&lt;br/&gt;Three Different Deal Stages (stack) — https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers&lt;br/&gt;Three Different Deal Stages (nextdc) — https://w.media/nextdc-pushes-back-against-goodman-and-digital-realty-as-stake-reaches-19-9/&lt;br/&gt;ResetData’s Contract Milestone (resetdata) — https://w.media/centuria-commits-further-au80m-to-resetdata-after-au200m-contract/&lt;br/&gt;Olmo’s TPU Training Run (olmo) — https://huggingface.co/blog/allenai/google-cloud-neurips&lt;br/&gt;Moving Data, Checking Results (storage) — https://huggingface.co/blog/hf-s3ream&lt;/p&gt;
+&lt;p&gt;https://tv.leeheggan.tech&lt;br/&gt;#DataCentres #APAC #AI&lt;/p&gt;</content:encoded>
+      <enclosure url="https://media.leeheggan.tech/dc-tv/assets/podcast/audio/ep21.mp3" length="12992403" type="audio/mpeg" />
+      <guid isPermaLink="false">dctv-episode-21</guid>
+      <pubDate>Sun, 13 Dec 2026 11:29:03 +0000</pubDate>
+      <itunes:duration>13:32</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>W.Media reports that Sea plans to invest S$1.2 billion over ten years in a 40 MW AI data centre within Singapore's Jurong Island Data Center Park.
+
+Weekly APAC data centre news · 2026-12-13 · AI-presented by DC TV
+
+0:00 This Week on DC TV
+0:15 APAC commitments: plans, grid agreements and power contracts
+2:39 Two separate tracks for data-centre power requirements
+4:52 Malaysia: Water Conditions and Project Approvals
+7:07 Reported Southeast Asian project pauses and Nvidia’s response
+9:20 Osaka and Vietnam
+9:52 Nvidia’s Diversion Response
+10:10 Three Different Deal Stages
+11:07 Markets
+11:37 ResetData’s Contract Milestone
+12:10 Olmo’s TPU Training Run
+12:46 Moving Data, Checking Results
+13:15 What We Need Next
+
+Story sources
+This Week on DC TV (sea) — https://w.media/sea-ltd-to-develop-a-40-mw-ai-data-center-in-singapore/
+This Week on DC TV (nsw) — https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/
+This Week on DC TV (water) — https://w.media/malaysia-to-reject-new-data-center-applications-if-water-supply-is-insufficient/
+This Week on DC TV (datagrid) — https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection/
+APAC commitments: plans, grid agreements and power contracts (amazon_ppa) — https://w.media/amazon-secures-114-mw-renewable-energy-supply-for-malaysian-data-centers/
+Two separate tracks for data-centre power requirements (aemc) — https://w.media/aemc-consults-on-mandatory-firming-obligation-for-australias-data-centres/
+Malaysia: Water Conditions and Project Approvals (malaysia_pipeline) — https://www.edgeprop.my/content/1918685/forty-three-60-approved-data-centre-projects-peninsular-malaysia-still-planning
+Reported Southeast Asian project pauses and Nvidia’s response (chip_halts) — https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources
+Reported Southeast Asian project pauses and Nvidia’s response (nvidia) — https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership
+Osaka and Vietnam (osaka) — https://w.media/capitaland-investment-commences-development-of-data-center-in-osaka/
+Osaka and Vietnam (viettel) — https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/
+Three Different Deal Stages (reech) — https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam/
+Three Different Deal Stages (stack) — https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers
+Three Different Deal Stages (nextdc) — https://w.media/nextdc-pushes-back-against-goodman-and-digital-realty-as-stake-reaches-19-9/
+ResetData’s Contract Milestone (resetdata) — https://w.media/centuria-commits-further-au80m-to-resetdata-after-au200m-contract/
+Olmo’s TPU Training Run (olmo) — https://huggingface.co/blog/allenai/google-cloud-neurips
+Moving Data, Checking Results (storage) — https://huggingface.co/blog/hf-s3ream
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</itunes:summary>
+    </item>
     <item>
       <title>Hunter Horizon Park Requests Up to 450 MW | DC TV</title>
       <link>https://www.youtube.com/watch?v=Iwyp_4hIlEg</link>
