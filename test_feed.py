@@ -3,7 +3,7 @@ from io import BytesIO
 from unittest.mock import patch
 from urllib.error import URLError
 
-from build_feed import fetch, mirror
+from build_feed import fetch, main, mirror
 
 
 def feed(guid='old', url='https://example.org/old.mp3', extra=''):
@@ -26,6 +26,12 @@ class MirrorTests(unittest.TestCase):
                 fetch()
         self.assertEqual(opener.call_count, 3)
         self.assertEqual(sleep.call_count, 2)
+
+    def test_source_outage_retains_the_current_feed_without_a_failed_run(self):
+        with patch('build_feed.fetch', side_effect=URLError('timeout')), \
+                patch('build_feed.Path.read_bytes') as read:
+            self.assertIsNone(main())
+        read.assert_not_called()
 
     def test_preserves_existing_and_adds_new_episode(self):
         extra = '<item><guid>new</guid><pubDate>new date</pubDate><enclosure url="https://example.org/new.mp3" length="456" type="audio/mpeg"/></item>'

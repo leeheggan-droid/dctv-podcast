@@ -51,10 +51,19 @@ def mirror(previous: bytes, incoming: bytes) -> bytes:
     return ET.tostring(new, encoding='utf-8', xml_declaration=True)
 
 
-if __name__ == '__main__':
+def main():
     target = Path(__file__).with_name('feed.xml')
-    updated = mirror(target.read_bytes(), fetch())
+    try:
+        incoming = fetch()
+    except URLError as exc:
+        print(f'Source unavailable after three attempts; retaining the current approved feed: {exc}')
+        return
+    updated = mirror(target.read_bytes(), incoming)
     staged = target.with_suffix('.xml.staged')
     staged.write_bytes(updated)
     staged.replace(target)
     print(f'Validated and mirrored {len(ET.fromstring(updated).findall("./channel/item"))} approved episodes')
+
+
+if __name__ == '__main__':
+    main()
