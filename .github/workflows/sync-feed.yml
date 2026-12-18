@@ -1,6 +1,9 @@
 name: Sync approved DC TV podcast feed
 on:
   workflow_dispatch:
+  pull_request:
+  push:
+    branches: [gh-pages]
   schedule:
     - cron: '7,37 * * * *'
 permissions:
@@ -20,6 +23,7 @@ jobs:
       - run: python -m unittest -v
       - run: python build_feed.py
       - name: Publish changed feed and request Pages build
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

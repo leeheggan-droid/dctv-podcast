@@ -1,5 +1,9 @@
 import unittest
-from build_feed import mirror
+from io import BytesIO
+from unittest.mock import patch
+from urllib.error import URLError
+
+from build_feed import fetch, mirror
 
 
 def feed(guid='old', url='https://example.org/old.mp3', extra=''):
@@ -7,6 +11,22 @@ def feed(guid='old', url='https://example.org/old.mp3', extra=''):
 
 
 class MirrorTests(unittest.TestCase):
+    def test_fetch_retries_transient_errors_without_changing_the_feed(self):
+        with patch('build_feed.urlopen', side_effect=[URLError('timeout'), URLError('timeout'),
+                                                      BytesIO(b'<rss/>')]) as opener, \
+                patch('build_feed.time.sleep') as sleep:
+            self.assertEqual(fetch(), b'<rss/>')
+        self.assertEqual(opener.call_count, 3)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [5, 10])
+
+    def test_fetch_stops_after_three_failed_attempts(self):
+        with patch('build_feed.urlopen', side_effect=URLError('timeout')) as opener, \
+                patch('build_feed.time.sleep') as sleep:
+            with self.assertRaises(URLError):
+                fetch()
+        self.assertEqual(opener.call_count, 3)
+        self.assertEqual(sleep.call_count, 2)
+
     def test_preserves_existing_and_adds_new_episode(self):
         extra = '<item><guid>new</guid><pubDate>new date</pubDate><enclosure url="https://example.org/new.mp3" length="456" type="audio/mpeg"/></item>'
         self.assertIn(b'<guid>new</guid>', mirror(feed(), feed(extra=extra)))

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Mirror the approved DC TV feed without changing published episode identity."""
 from pathlib import Path
+import time
+from urllib.error import URLError
 from urllib.request import urlopen
 from xml.etree import ElementTree as ET
 
@@ -10,6 +12,17 @@ ATOM = 'http://www.w3.org/2005/Atom'
 for prefix, uri in [('itunes', 'http://www.itunes.com/dtds/podcast-1.0.dtd'),
                     ('atom', ATOM), ('content', 'http://purl.org/rss/1.0/modules/content/')]:
     ET.register_namespace(prefix, uri)
+
+
+def fetch() -> bytes:
+    for attempt in range(3):
+        try:
+            with urlopen(SOURCE, timeout=60) as response:
+                return response.read()
+        except URLError:
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
 
 
 def mirror(previous: bytes, incoming: bytes) -> bytes:
@@ -40,8 +53,7 @@ def mirror(previous: bytes, incoming: bytes) -> bytes:
 
 if __name__ == '__main__':
     target = Path(__file__).with_name('feed.xml')
-    with urlopen(SOURCE, timeout=60) as response:
-        updated = mirror(target.read_bytes(), response.read())
+    updated = mirror(target.read_bytes(), fetch())
     staged = target.with_suffix('.xml.staged')
     staged.write_bytes(updated)
     staged.replace(target)
