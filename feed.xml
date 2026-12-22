@@ -5,7 +5,7 @@
     <link>https://tv.leeheggan.tech</link>
     <description>Hosted by Lee Heggan. The weekly AI-anchored wrap of Asia-Pacific data-centre news. Claire and Wenjia walk the biggest leases, builds, loans and market moves across APAC every week — every claim sourced and reviewed before air. Watch the show at tv.leeheggan.tech.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 11:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:15:21 +0000</lastBuildDate>
     <generator>dc-tv pipeline/podcast.py</generator>
     <atom:link href="https://leeheggan-droid.github.io/dctv-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Lee Heggan</itunes:author>
@@ -24,6 +24,96 @@
       <itunes:name>Lee Heggan</itunes:name>
       <itunes:email>tv@leeheggan.tech</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Anthropic’s Sydney lease: earnings conditions and energy obligations | DC TV</title>
+      <link>https://www.youtube.com/watch?v=06xB7oFQSEo</link>
+      <description>W.Media reports that Macquarie Technology Group signed a 15-year lease with Anthropic covering all of IC3 SuperWest in Sydney.
+
+Weekly APAC data centre news · 2026-12-20 · AI-presented by DC TV
+
+0:00 This Week on DC TV
+0:13 Anthropic’s Sydney lease: earnings conditions and energy obligations
+2:46 AirTrunk MEL3: Proposed Capacity, Not Secured Supply
+5:05 Singapore and Malaysia: Allocation Is Not Delivery
+7:21 Chip access: contract action and diplomatic cooperation
+9:42 Regional Briefs
+10:12 Nvidia’s Ownership Proposal
+10:40 Funding and Land
+11:14 Markets
+12:26 Bridge’s Two Fronts
+13:04 Measuring Human Oversight
+13:45 Seeing Is Not Verifying
+14:11 Keep the Distinctions Clear
+
+Story sources
+This Week on DC TV (C01) — https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/
+This Week on DC TV (C05) — https://w.media/aws-and-edb-agree-on-proposed-100-mw-data-center-allocation-in-singapore/
+This Week on DC TV (C06) — https://w.media/malaysia-scrutinizes-data-center-phantom-demand-as-planned-capacity-approaches-23-gw/
+This Week on DC TV (C17) — https://openai.com/index/human-oversight-of-ai-research
+Anthropic’s Sydney lease: earnings conditions and energy obligations (C03) — https://w.media/nsw-finalises-mandatory-renewable-energy-and-network-cost-rules-for-data-centres/
+AirTrunk MEL3: Proposed Capacity, Not Secured Supply (C04) — https://w.media/airtrunk-and-european-energy-progress-650-mw-of-proposed-renewables/
+Chip access: contract action and diplomatic cooperation (C07) — https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant
+Chip access: contract action and diplomatic cooperation (C08) — https://w.media/singapore-is-engaging-with-the-us-on-chip-exports-and-more-behind-the-scenes-says-pm/
+Regional Briefs (C10) — https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/
+Regional Briefs (C11) — https://w.media/converge-lays-out-plan-to-turn-its-infrastructure-into-an-ai-platform/
+Nvidia’s Ownership Proposal (C14) — https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers
+Funding and Land (C12) — https://announcements.asx.com.au/asxpdf/2924-03174857-2A1717041.pdf
+Markets (C16) — https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending
+Bridge’s Two Fronts (C09) — https://w.media/bridge-data-centres-and-itochu-collaborate-on-dc-development-in-japan/
+Seeing Is Not Verifying (C18) — https://openai.com/index/introducing-gpt-live-1-2
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</description>
+      <content:encoded>&lt;p&gt;W.Media reports that Macquarie Technology Group signed a 15-year lease with Anthropic covering all of IC3 SuperWest in Sydney.&lt;/p&gt;
+&lt;p&gt;Weekly APAC data centre news · 2026-12-20 · AI-presented by DC TV&lt;/p&gt;
+&lt;p&gt;0:00 This Week on DC TV&lt;br/&gt;0:13 Anthropic’s Sydney lease: earnings conditions and energy obligations&lt;br/&gt;2:46 AirTrunk MEL3: Proposed Capacity, Not Secured Supply&lt;br/&gt;5:05 Singapore and Malaysia: Allocation Is Not Delivery&lt;br/&gt;7:21 Chip access: contract action and diplomatic cooperation&lt;br/&gt;9:42 Regional Briefs&lt;br/&gt;10:12 Nvidia’s Ownership Proposal&lt;br/&gt;10:40 Funding and Land&lt;br/&gt;11:14 Markets&lt;br/&gt;12:26 Bridge’s Two Fronts&lt;br/&gt;13:04 Measuring Human Oversight&lt;br/&gt;13:45 Seeing Is Not Verifying&lt;br/&gt;14:11 Keep the Distinctions Clear&lt;/p&gt;
+&lt;p&gt;Story sources&lt;br/&gt;This Week on DC TV (C01) — https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/&lt;br/&gt;This Week on DC TV (C05) — https://w.media/aws-and-edb-agree-on-proposed-100-mw-data-center-allocation-in-singapore/&lt;br/&gt;This Week on DC TV (C06) — https://w.media/malaysia-scrutinizes-data-center-phantom-demand-as-planned-capacity-approaches-23-gw/&lt;br/&gt;This Week on DC TV (C17) — https://openai.com/index/human-oversight-of-ai-research&lt;br/&gt;Anthropic’s Sydney lease: earnings conditions and energy obligations (C03) — https://w.media/nsw-finalises-mandatory-renewable-energy-and-network-cost-rules-for-data-centres/&lt;br/&gt;AirTrunk MEL3: Proposed Capacity, Not Secured Supply (C04) — https://w.media/airtrunk-and-european-energy-progress-650-mw-of-proposed-renewables/&lt;br/&gt;Chip access: contract action and diplomatic cooperation (C07) — https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant&lt;br/&gt;Chip access: contract action and diplomatic cooperation (C08) — https://w.media/singapore-is-engaging-with-the-us-on-chip-exports-and-more-behind-the-scenes-says-pm/&lt;br/&gt;Regional Briefs (C10) — https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/&lt;br/&gt;Regional Briefs (C11) — https://w.media/converge-lays-out-plan-to-turn-its-infrastructure-into-an-ai-platform/&lt;br/&gt;Nvidia’s Ownership Proposal (C14) — https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers&lt;br/&gt;Funding and Land (C12) — https://announcements.asx.com.au/asxpdf/2924-03174857-2A1717041.pdf&lt;br/&gt;Markets (C16) — https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending&lt;br/&gt;Bridge’s Two Fronts (C09) — https://w.media/bridge-data-centres-and-itochu-collaborate-on-dc-development-in-japan/&lt;br/&gt;Seeing Is Not Verifying (C18) — https://openai.com/index/introducing-gpt-live-1-2&lt;/p&gt;
+&lt;p&gt;https://tv.leeheggan.tech&lt;br/&gt;#DataCentres #APAC #AI&lt;/p&gt;</content:encoded>
+      <enclosure url="https://media.leeheggan.tech/dc-tv/assets/podcast/audio/ep22.mp3" length="13904019" type="audio/mpeg" />
+      <guid isPermaLink="false">dctv-episode-22</guid>
+      <pubDate>Tue, 22 Dec 2026 16:14:01 +0000</pubDate>
+      <itunes:duration>14:29</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>W.Media reports that Macquarie Technology Group signed a 15-year lease with Anthropic covering all of IC3 SuperWest in Sydney.
+
+Weekly APAC data centre news · 2026-12-20 · AI-presented by DC TV
+
+0:00 This Week on DC TV
+0:13 Anthropic’s Sydney lease: earnings conditions and energy obligations
+2:46 AirTrunk MEL3: Proposed Capacity, Not Secured Supply
+5:05 Singapore and Malaysia: Allocation Is Not Delivery
+7:21 Chip access: contract action and diplomatic cooperation
+9:42 Regional Briefs
+10:12 Nvidia’s Ownership Proposal
+10:40 Funding and Land
+11:14 Markets
+12:26 Bridge’s Two Fronts
+13:04 Measuring Human Oversight
+13:45 Seeing Is Not Verifying
+14:11 Keep the Distinctions Clear
+
+Story sources
+This Week on DC TV (C01) — https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/
+This Week on DC TV (C05) — https://w.media/aws-and-edb-agree-on-proposed-100-mw-data-center-allocation-in-singapore/
+This Week on DC TV (C06) — https://w.media/malaysia-scrutinizes-data-center-phantom-demand-as-planned-capacity-approaches-23-gw/
+This Week on DC TV (C17) — https://openai.com/index/human-oversight-of-ai-research
+Anthropic’s Sydney lease: earnings conditions and energy obligations (C03) — https://w.media/nsw-finalises-mandatory-renewable-energy-and-network-cost-rules-for-data-centres/
+AirTrunk MEL3: Proposed Capacity, Not Secured Supply (C04) — https://w.media/airtrunk-and-european-energy-progress-650-mw-of-proposed-renewables/
+Chip access: contract action and diplomatic cooperation (C07) — https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant
+Chip access: contract action and diplomatic cooperation (C08) — https://w.media/singapore-is-engaging-with-the-us-on-chip-exports-and-more-behind-the-scenes-says-pm/
+Regional Briefs (C10) — https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/
+Regional Briefs (C11) — https://w.media/converge-lays-out-plan-to-turn-its-infrastructure-into-an-ai-platform/
+Nvidia’s Ownership Proposal (C14) — https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers
+Funding and Land (C12) — https://announcements.asx.com.au/asxpdf/2924-03174857-2A1717041.pdf
+Markets (C16) — https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending
+Bridge’s Two Fronts (C09) — https://w.media/bridge-data-centres-and-itochu-collaborate-on-dc-development-in-japan/
+Seeing Is Not Verifying (C18) — https://openai.com/index/introducing-gpt-live-1-2
+
+https://tv.leeheggan.tech
+#DataCentres #APAC #AI</itunes:summary>
+    </item>
     <item>
       <title>APAC commitments: plans, grid agreements and power contracts | DC TV</title>
       <link>https://www.youtube.com/watch?v=PQW157VjrWI</link>
